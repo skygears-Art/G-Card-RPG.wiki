@@ -1,1 +1,1 @@
-Patch Notes
+[Latest Patch Notes](https://github.com/skygears-Art/G-Card-RPG/wiki/Patch-Notes)
